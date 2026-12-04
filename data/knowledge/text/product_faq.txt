@@ -1,0 +1,23 @@
+Orbitly Home Robotics - Customer FAQ
+
+Q: What is the warranty on the Orbitly R2?
+A: The Orbitly R2 (model R2-X400) has a 24-month limited warranty from the date of purchase.
+The battery is covered for 12 months. Damage from water, drops or unofficial chargers is not covered.
+
+Q: How do I return a product?
+A: Unused products can be returned within 30 days of delivery for a full refund. Opened products
+can be returned within 14 days if they are in their original packaging. Refunds are issued to
+the original payment method within 7 business days of receiving the return.
+
+Q: Which countries do you ship to?
+A: We ship to the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Delivery takes 2-5 business days.
+Orders above AED 500 ship for free.
+
+Q: What does error E-17 mean?
+A: E-17 means the main brush is jammed. See section 5 of the user manual for the fix.
+
+Q: Can the R2 connect to 5 GHz Wi-Fi?
+A: No. The R2 supports 2.4 GHz Wi-Fi networks only.
+
+Q: How much does a replacement HEPA filter cost?
+A: A pack of 3 HEPA filters (part R2-HF3) costs AED 79.

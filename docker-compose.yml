@@ -1,0 +1,46 @@
+# Full stack on one machine:  docker compose up --build
+#   Qdrant      http://localhost:6333/dashboard
+#   API         http://localhost:8000/docs
+#   UI          http://localhost:8501
+# The LLM runs in Ollama on your host (GPU) and is reached via host.docker.internal.
+
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    ports:
+      - "6333:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    restart: unless-stopped
+
+  api:
+    build: .
+    image: multimodal-rag:latest
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      RAG_QDRANT_URL: http://qdrant:6333
+      RAG_LLM_BASE_URL: ${RAG_LLM_BASE_URL_DOCKER:-http://host.docker.internal:11434/v1}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "8000:8000"
+    depends_on:
+      - qdrant
+    restart: unless-stopped
+
+  ui:
+    image: multimodal-rag:latest
+    command: ["streamlit", "run", "ui/app.py", "--server.port=8501", "--server.address=0.0.0.0"]
+    environment:
+      RAG_API_URL: http://api:8000
+      RAG_API_KEY: ${RAG_API_KEY:-}
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  qdrant_data:

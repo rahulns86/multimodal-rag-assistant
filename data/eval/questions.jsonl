@@ -1,0 +1,15 @@
+{"question": "How many days of annual leave do full-time employees get?", "expected_source": "hr_leave_policy.md", "expected_keywords": ["22"]}
+{"question": "How many unused leave days can be carried over and until when?", "expected_source": "hr_leave_policy.md", "expected_keywords": ["5", "31 March"]}
+{"question": "Can I work remotely during probation?", "expected_source": "hr_leave_policy.md", "expected_keywords": ["3 months"]}
+{"question": "What is the warranty period of the R2 and is the battery covered?", "expected_source": "product_faq.txt", "expected_keywords": ["24", "12"]}
+{"question": "What is the return window for opened products?", "expected_source": "product_faq.txt", "expected_keywords": ["14"]}
+{"question": "How much is a pack of replacement HEPA filters?", "expected_source": "product_faq.txt", "expected_keywords": ["79"]}
+{"question": "How do I fix error E-17?", "expected_source": "orbitly_r2_user_manual.pdf", "expected_keywords": ["brush"]}
+{"question": "What is the suction power and battery capacity of the R2?", "expected_source": "orbitly_r2_user_manual.pdf", "expected_keywords": ["6000", "5200"]}
+{"question": "How often should the HEPA filter be replaced?", "expected_source": "orbitly_r2_user_manual.pdf", "expected_keywords": ["3 months"]}
+{"question": "How long does the battery last in Turbo mode?", "expected_source": "orbitly_r2_user_manual.pdf", "expected_keywords": ["75"]}
+{"question": "Which support ticket category increased the most from Q2 to Q3 2026?", "expected_source": "q3_support_tickets_chart.png", "expected_keywords": ["E-17"]}
+{"question": "What happens after the courier pickup in a warranty claim?", "expected_source": "warranty_claim_process.png", "expected_keywords": ["10 business days"]}
+{"question": "What is retrieval-augmented generation?", "expected_source": "wikipedia.org/wiki/Retrieval-augmented_generation", "expected_keywords": ["retriev"]}
+{"question": "What is the CEO's favourite football team?", "expected_source": null}
+{"question": "What is the price of the Orbitly R5 lawn mower?", "expected_source": null}

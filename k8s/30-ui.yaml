@@ -1,0 +1,45 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: rag-ui
+  namespace: rag
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: rag-ui
+  template:
+    metadata:
+      labels:
+        app: rag-ui
+    spec:
+      containers:
+        - name: ui
+          image: multimodal-rag:latest
+          imagePullPolicy: IfNotPresent
+          command: ["streamlit", "run", "ui/app.py", "--server.port=8501", "--server.address=0.0.0.0"]
+          env:
+            - name: RAG_API_URL
+              value: "http://rag-api:8000"
+            - name: RAG_API_KEY
+              valueFrom:
+                secretKeyRef: { name: rag-secrets, key: RAG_API_KEY, optional: true }
+          ports:
+            - containerPort: 8501
+          resources:
+            requests: { cpu: "100m", memory: "256Mi" }
+            limits: { cpu: "500m", memory: "1Gi" }
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: rag-ui
+  namespace: rag
+spec:
+  type: NodePort
+  selector:
+    app: rag-ui
+  ports:
+    - port: 8501
+      targetPort: 8501
+      nodePort: 30851

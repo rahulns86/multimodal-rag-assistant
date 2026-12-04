@@ -1,0 +1,4 @@
+# Tests and linting (CI uses this; no model downloads needed)
+-r requirements-core.txt
+pytest>=8
+ruff>=0.6
