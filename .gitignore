@@ -9,4 +9,3 @@ eval_report.json
 .ruff_cache/
 *.egg-info/
 .DS_Store
-.env.example
